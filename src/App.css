@@ -1,0 +1,14 @@
+/* For Chrome, Safari, Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* For Firefox */
+html {
+  scrollbar-width: none; /* hide scrollbar */
+}
+
+/* For IE, Edge (old) */
+body {
+  -ms-overflow-style: none; /* hide scrollbar */
+}
